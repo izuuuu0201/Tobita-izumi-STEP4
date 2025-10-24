@@ -21,10 +21,10 @@
         <p>名前:<?= $name ?></p>
         <p>年齢:<?= $age ?></p>
         <p>電話番号:<?= $phone ?></p>
-        <P>メールアドレス:<?= $email ?></p>
-        <P>住所:<?= $address ?></p>
+        <p>メールアドレス:<?= $email ?></p>
+        <p>住所:<?= $address ?></p>
         <p>質問:<?= $question ?></p>
-        <P>性別:<?= $gender ?></p>
+        <p>性別:<?= $gender ?></p>
 </body>
 </html>
 

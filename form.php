@@ -2,11 +2,11 @@
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
-    <title>フォーム入力<title>
+    <title>フォーム入力</title>
 </head>
 <body>
-    <h1>フォーム入力<</h1>
-    <form action="confirm_book.php"method="post>
+    <h1>フォーム入力</h1>
+    <form action="conform.php"method="post">
     　<label for="username">名前:</label>
       <input type="text"id="username"name="username"><br><br>
 
@@ -28,13 +28,13 @@
       <input type="text"id="question"name="question"><br><br>
 
       <label for="gender">性別:</label>
-      <input type="rabio"id="male"name="gender" value=male"><br><br>
+      <input type="radio"id="male"name="gender" value=male"><br><br>
       <label for="male">男性</label>
 
       <input type="radio" id="femele" name="gender" value="female"><br><br>
       <label for="female">女性</label>
 
-      <button type="submit">送信</buttou>
+      <button type="submit">送信</button>
    </form>
 </body>
 </html>
